@@ -1,0 +1,16 @@
+services:
+  db:
+    image: postgres:16
+    container_name: goit_hw10_postgres
+    restart: always
+    environment:
+      POSTGRES_DB: hw10
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: 567234
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data_hw10:/var/lib/postgresql/data
+
+volumes:
+  postgres_data_hw10:
